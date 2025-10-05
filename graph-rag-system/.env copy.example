@@ -1,0 +1,26 @@
+# Application
+DEBUG=false
+SECRET_KEY=your-secret-key-here
+
+# Database
+NEO4J_PASSWORD=your-neo4j-password
+POSTGRES_PASSWORD=your-postgres-password
+
+# Cloud Storage
+STORAGE_BACKEND=s3
+AWS_ACCESS_KEY_ID=your-aws-access-key
+AWS_SECRET_ACCESS_KEY=your-aws-secret-key
+S3_BUCKET=graph-rag-documents
+
+# Vector Database
+VECTOR_DB_BACKEND=pinecone
+PINECONE_API_KEY=your-pinecone-api-key
+PINECONE_ENVIRONMENT=your-pinecone-environment
+
+# LLM Providers
+OPENAI_API_KEY=your-openai-api-key
+ANTHROPIC_API_KEY=your-anthropic-api-key
+DEFAULT_LLM_PROVIDER=openai
+
+# Monitoring (optional)
+SENTRY_DSN=your-sentry-dsn
